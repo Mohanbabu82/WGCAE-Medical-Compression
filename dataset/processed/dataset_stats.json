@@ -1,0 +1,6 @@
+{
+  "brain_mri": 20,
+  "chest_xray": 20,
+  "dermoscopy": 20,
+  "lung_ct": 20
+}

@@ -1,0 +1,23 @@
+2026-03-13 00:46:34,574 | INFO | ======================================================================
+2026-03-13 00:46:34,704 | INFO | Paper: Wavelet-Guided Convolutional Autoencoder
+2026-03-13 00:46:34,705 | INFO | ======================================================================
+2026-03-13 00:46:34,719 | INFO | $ python data_preparation/generate_sample_dataset.py
+2026-03-13 00:46:35,038 | ERROR | Error: Traceback (most recent call last):
+  File "C:\Users\MOHAN BABU\Desktop\wavelet vscode\WGCAE-Medical-Compression\data_preparation\generate_sample_dataset.py", line 2, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+2026-03-13 01:00:39,935 | INFO | ======================================================================
+2026-03-13 01:00:39,964 | INFO | Paper: Wavelet-Guided Convolutional Autoencoder
+2026-03-13 01:00:39,965 | INFO | ======================================================================
+2026-03-13 01:00:39,978 | INFO | $ python data_preparation/generate_sample_dataset.py
+2026-03-13 01:00:56,394 | INFO | $ python data_preparation/prepare_dataset.py
+2026-03-13 01:01:08,116 | ERROR | Error: Traceback (most recent call last):
+  File "C:\Users\MOHAN BABU\Desktop\wavelet vscode\WGCAE-Medical-Compression\data_preparation\prepare_dataset.py", line 162, in <module>
+    prepare_medical_dataset()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MOHAN BABU\Desktop\wavelet vscode\WGCAE-Medical-Compression\data_preparation\prepare_dataset.py", line 87, in prepare_medical_dataset
+    dataset_dirs = [d for d in os.listdir(raw_dir) if os.path.isdir(os.path.join(raw_dir, d))]
+                               ~~~~~~~~~~^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'dataset/raw'
+
